@@ -1,3 +1,4 @@
+
 # Experiment 2: Blockchain-Based Crowdfunding (Kickstarter Alternative)
 ## Aim:
 To create a decentralized crowdfunding platform where donors contribute funds only if the campaign goal is met.
@@ -62,5 +63,8 @@ contract Crowdfunding {
 ```
 # Expected Output:
 
+<img width="1920" height="1200" alt="Screenshot (156)" src="https://github.com/user-attachments/assets/3071ef49-d5e7-43e8-945f-33f5efa2adbe" />
+<img width="1920" height="1200" alt="Screenshot (155)" src="https://github.com/user-attachments/assets/82d826b6-7f65-4c1b-ba83-70ba9c40c50a" />
 
 # RESULT: 
+Thus the decentralized crowdfunding platform where donors contribute funds only if the campaign goal is met has been done sucessfully
